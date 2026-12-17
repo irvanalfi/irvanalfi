@@ -2,9 +2,18 @@
 
 ### Full-Stack Web Developer.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=irvanalfi&label=Profile views&color=0e75b6&style=flat" alt="irvanalfi" /> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=irvanalfi&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=irvanalfi" alt="irvanalfi" /></a> </p>
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img
+      src="https://gitshine.com/trophy?username=irvanalfi&theme=tokyonight&no-frame=true&no-bg=true"
+      alt="GitHub Trophies"
+    />
+  </a>
+</p>
 
 <p align="left"> <a href="https://twitter.com/irvan_alfi" target="blank"><img src="https://img.shields.io/twitter/follow/irvan_alfi?logo=twitter&style=for-the-badge" alt="irvan_alfi" /></a> </p>
 
