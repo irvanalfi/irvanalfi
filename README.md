@@ -1,6 +1,6 @@
 # Hi 👋, I'm M Irvan Alfi Hidayat
 
-### Full-Stack Developer | Building Web Applications & Digital Solutions.
+### Full-Stack Web Developer.
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=irvanalfi&label=Profile views&color=0e75b6&style=flat" alt="irvanalfi" /> </p>
 
@@ -8,7 +8,7 @@
 
 <p align="left"> <a href="https://twitter.com/irvan_alfi" target="blank"><img src="https://img.shields.io/twitter/follow/irvan_alfi?logo=twitter&style=for-the-badge" alt="irvan_alfi" /></a> </p>
 
-- 🔭 I'm currently working on **Full-Stack Developer passionate about building practical, reliable, and user-friendly web applications. I enjoy turning ideas and business requirements into maintainable software solutions.**
+- 🔭 I'm currently working on **Full-Stack Web Developer passionate about building practical, reliable, and user-friendly web applications. I enjoy turning ideas and business requirements into maintainable software solutions.**
 
 - 🌱 I'm currently learning **TypeScript and Golang**
 
